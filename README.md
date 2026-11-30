@@ -239,6 +239,11 @@ Sahel Sharifymoghaddam, Yauhen Babakhin, Reza Esfandiarpoor, Oliver Holworthy, J
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2610.35840)
 
+- *SOARS: System One Assisted Reranking for Agentic Search*  
+Amin Bigdeli, Liye Fu, Fattane Zarrinkalam, Joel Stremmel, Elizabeth Lingg  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2611.32917)
+
 ### Structured & Hierarchical Retrieval
 
 Reorganizing the corpus itself into structures (graphs, hierarchies, wikis) that agents can traverse, rather than a flat similarity index.
@@ -540,6 +545,11 @@ arXiv, 2026
 Oleg Zendel, Kun Ran, Chenglong Ma, Nguyen Khoi Vo, Shuai Wang  
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2611.16425)
+
+- *Can Search Agents Correct Their Own Errors? Evaluating Retrieval, Evidence Delivery, and Answer Completion*  
+Venkata Pagadala, K. Rajasekhara Rao, Pratyay Ganguly  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2611.30243)
 
 ## The Agentic Search Loop
 
@@ -988,6 +998,11 @@ Zhuowen Liu, Bohan Cui, YinShang Guo, Yuting Wang, Hao Li
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2608.06012)
 
+- *CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting*  
+Ramraj Chandradevan, Sayontan Ghosh, Vinoth Selvendran  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2611.31185)
+
 ## Systems & Benchmarks
 
 ### Systems & Frameworks
@@ -1155,6 +1170,11 @@ arXiv, 2026
 Ruofan Wu, Peiran Xu, Xiaolong Li, Fan Shu, Soyoung Yoon, Yite Wang, Xiaodong Yu, Boyi Liu, Feng Yan, Debiao Li, Yuxiong He, Zhewei Yao  
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2609.09410)
+
+- *DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents*  
+Han Huang, Yuchen Yan, Xingyu Wu, Yijun Li, Chao Deng, Jie Liu, Jin Ma, Yongliang Shen  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2611.34852) | 🛠️ [code](https://github.com/ZJU-REAL/DRBenchPro) | 🌐 [project](https://zjureal.com/DRBenchPro/)
 
 
 ## Resources
