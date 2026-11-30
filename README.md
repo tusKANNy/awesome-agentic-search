@@ -446,6 +446,11 @@ arXiv, 2026
 
 Studies characterizing agentic query workloads, comparing retrieval interfaces, and evaluating retrieval quality in deep research settings.
 
+- *Over-Searching in Search-Augmented Large Language Models*  
+Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, Bhuwan Dhingra  
+EACL 2026  
+📄 [paper](https://arxiv.org/abs/2601.05503) | 🛠️ [code](https://github.com/apple/ml-over-searching)
+
 - *Rerank Before You Reason: Analyzing Reranking Tradeoffs through Effective Token Cost in Deep Search Agents*  
 Sahel Sharifymoghaddam, Jimmy Lin  
 arXiv, 2026  
