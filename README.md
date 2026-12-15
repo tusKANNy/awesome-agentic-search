@@ -185,6 +185,11 @@ Chenjie Qiu, Zixuan Zeng, Shaobin Shi, Bingfeng Chen, Dongsheng Luo, Boyan Xu
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2610.40409) | 🛠️ [code](https://github.com/yausankit/on-policy-state-training)
 
+- *Recursive Dense Retrieval (RDR)*  
+Justus-Jonas Erker, Indraneil Paul, Nishchay Yadav, Nils Reimers, Goran Glavaš, Iryna Gurevych  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2612.18472)
+
 ### Reranking
 
 Reranking components made reasoning-aware or reorganized around agentic search, rather than a fixed sequential pass.
@@ -456,6 +461,11 @@ Sahel Sharifymoghaddam, Jimmy Lin
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2601.14224) | 🛠️ [code](https://github.com/texttron/BrowseComp-Plus)
 
+- *Agentic Search in the Wild: Intents and Trajectory Dynamics from 14M+ Real Search Requests*  
+Jingjie Ning, João Coelho, Yibo Kong, Yunfan Long, Bruno Martins, João Magalhães, Jamie Callan, Chenyan Xiong  
+SIGIR, 2026  
+📄 [paper](https://arxiv.org/abs/2601.17617)
+
 - *SAGE: Benchmarking and Improving Retrieval for Deep Research Agents*  
 Tiansheng Hu, Yilun Zhao, Canyu Zhang, Arman Cohan, Chen Zhao  
 arXiv, 2026  
@@ -555,6 +565,11 @@ arXiv, 2026
 Venkata Pagadala, K. Rajasekhara Rao, Pratyay Ganguly  
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2611.30243)
+
+- *SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval*  
+Sahngmin Yoo, Sehyun Kwon  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2612.14861)
 
 ## The Agentic Search Loop
 
@@ -736,6 +751,11 @@ arXiv, 2026
 Heydar Soudani, Elizabeth Lingg, Faegheh Hasibi, Navid Rekabsaz  
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2608.15191)
+
+- *ParetoPush: Expanding the Accuracy–Efficiency Frontier of Search Agents Beyond Their Natural Rollouts*  
+Ruiying Peng, Jun Li, Baoquan Fan, Yutao Xie, Wenqian Cui  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2612.14034)
 
 ### Context & Memory Management
 
