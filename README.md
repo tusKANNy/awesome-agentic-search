@@ -972,6 +972,11 @@ Minhao Sun, Xian-Ling Mao, Eric Tao, Zi-Ao Ma, Zhijing Wu
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2611.01987)
 
+- *SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering*<br>
+  Qiming Shi, Zhaolu Kang, Yunfan Zhou, Di Weng, Yingcai Wu<br>
+  EMNLP, 2026<br>
+  📄 [paper](https://aclanthology.org/2026.emnlp-main.894/) · 💻 [code](https://github.com/KhanCold/spader)
+
 - *MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation*<br>
   Yuhan Sun, Jiaxin Zhao, Yongdong Luo, Yibo Hu, Meiguang Jin, Junfeng Ma, Weixun Wang, Weihang Pan, Zhongan Bi<br>
   arXiv, 2026<br>
