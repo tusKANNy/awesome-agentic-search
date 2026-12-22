@@ -668,6 +668,11 @@ Xinze Li, Dingwen Zhang, Zhenghao Liu, Yukun Yan, Shuo Wang, Yu Gu, Ge Yu, Maoso
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2610.29792) | 🛠️ [code](https://github.com/NEUIR/MAPS)
 
+- *Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping (DISC)*  
+Youchao Zhou, Heyan Huang, Shumin Shi, Shuanghong Huang, Xinglin Wang, Rong-Cheng Tu, Lizi Liao, Yang Deng  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2612.20834)
+
 ### Adaptive Retrieval Control
 
 When to retrieve, how many times, and when to stop — including the decision between internal parametric knowledge and external retrieval.
@@ -756,6 +761,11 @@ arXiv, 2026
 Ruiying Peng, Jun Li, Baoquan Fan, Yutao Xie, Wenqian Cui  
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2612.14034)
+
+- *Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search*  
+Philipp Schwartenbeck, Ke Tran, Srivani Kambhampati, Adrià de Gispert, Felix Hieber  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2612.30423)
 
 ### Context & Memory Management
 
