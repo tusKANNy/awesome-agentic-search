@@ -619,6 +619,11 @@ Soyoung Yoon, Boyi Liu, Yite Wang, Ruofan Wu, Canwen Xu, Nikki Lijing Kuang, Seu
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2609.01870)
 
+- *Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents*  
+Feiyu Gavin Zhu, Xiaoyu Zhu, Jiqi Yang, Rui Yang, Arnab Kumar Mondal, Yancheng Wang, Xinke Deng, Jean Oh, Reid Simmons, Joerg Liebelt, Xiang Kong, Zhongyu Jiang  
+ICLR, 2027  
+📄 [paper](https://arxiv.org/abs/2610.01892) | 🛠️ [unofficial code](https://github.com/zfy0314/ssr-unofficial)
+
 ### Query Formulation & Decomposition
 
 How the agent structures, decomposes, and parallelizes its search queries.
