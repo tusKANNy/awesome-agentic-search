@@ -621,7 +621,7 @@ arXiv, 2026
 
 - *Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents*  
 Feiyu Gavin Zhu, Xiaoyu Zhu, Jiqi Yang, Rui Yang, Arnab Kumar Mondal, Yancheng Wang, Xinke Deng, Jean Oh, Reid Simmons, Joerg Liebelt, Xiang Kong, Zhongyu Jiang  
-ICLR, 2027  
+arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2610.01892) | 🛠️ [unofficial code](https://github.com/zfy0314/ssr-unofficial)
 
 ### Query Formulation & Decomposition
@@ -987,15 +987,15 @@ Minhao Sun, Xian-Ling Mao, Eric Tao, Zi-Ao Ma, Zhijing Wu
 arXiv, 2026  
 📄 [paper](https://arxiv.org/abs/2611.01987)
 
-- *SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering*<br>
-  Qiming Shi, Zhaolu Kang, Yunfan Zhou, Di Weng, Yingcai Wu<br>
-  EMNLP, 2026<br>
-  📄 [paper](https://aclanthology.org/2026.emnlp-main.894/) · 💻 [code](https://github.com/KhanCold/spader)
+- *SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering*  
+Qiming Shi, Zhaolu Kang, Yunfan Zhou, Di Weng, Yingcai Wu  
+EMNLP, 2026  
+📄 [paper](https://aclanthology.org/2026.emnlp-main.894/) | 🛠️ [code](https://github.com/KhanCold/spader)
 
-- *MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation*<br>
-  Yuhan Sun, Jiaxin Zhao, Yongdong Luo, Yibo Hu, Meiguang Jin, Junfeng Ma, Weixun Wang, Weihang Pan, Zhongan Bi<br>
-  arXiv, 2026<br>
-  📄 [paper](https://arxiv.org/abs/2610.23234)
+- *MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation*  
+Yuhan Sun, Jiaxin Zhao, Yongdong Luo, Yibo Hu, Meiguang Jin, Junfeng Ma, Weixun Wang, Weihang Pan, Zhongan Bi  
+arXiv, 2026  
+📄 [paper](https://arxiv.org/abs/2610.23234)
 
 - *From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research (LEAD-RL)*  
 Yuyang Wu, Yang Liu, Zequn Xie, Junjie Wang, Dan Yang, Zehao Tan, Ding-Chu Zhang, Junming Yang, Yue Shen, Jian Wang, Jinjie Gu  
